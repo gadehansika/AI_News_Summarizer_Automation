@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI News Summarizer | Gade Hansika</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f7fb;
+            color: #202b3c;
+            line-height: 1.7;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #101d36, #234879);
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        header p {
+            max-width: 700px;
+            margin: auto;
+            color: #dce5f5;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #315078;
+            padding: 7px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        /* Main content */
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #e3e9f1;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+        }
+
+        h2 {
+            color: #14213d;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        /* Technologies */
+        .technologies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .technologies span {
+            background: #edf3fc;
+            color: #244a7c;
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        /* Workflow */
+        .workflow {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .step {
+            background: #f8faff;
+            border: 1px solid #dce5f1;
+            padding: 18px;
+            border-radius: 10px;
+        }
+
+        .step h3 {
+            color: #244a7c;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .step p {
+            font-size: 14px;
+            color: #627087;
+        }
+
+        /* Output screenshots */
+        .screenshots {
+            display: grid;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .screenshots img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #e0e5ec;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        figcaption {
+            color: #627087;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        ul, ol {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
+        /* Links */
+        .links a {
+            display: inline-block;
+            background: #14213d;
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 8px 8px 0 0;
+        }
+
+        .links a:hover {
+            background: #315b96;
+        }
+
+        /* Footer */
+        footer {
+            background: #101d36;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 700px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            .workflow {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <span class="tag">GENERATIVE AI PROJECT</span>
+
+        <h1>AI News Summarizer</h1>
+
+        <p>
+            An automated AI-powered workflow that collects the latest
+            AI and technology news, generates concise summaries using
+            Google Gemini, and delivers them directly to Gmail.
+        </p>
+    </header>
+
+    <main>
+
+        <!-- Project Overview -->
+        <section>
+            <h2>Project Overview</h2>
+
+            <p>
+                The AI News Summarizer is an automated news collection
+                and summarization workflow developed using n8n and
+                Google Gemini. It retrieves news articles from RSS feeds,
+                processes the collected information using a Large Language
+                Model (LLM), and sends summarized news updates through Gmail.
+            </p>
+        </section>
+
+        <!-- Technologies -->
+        <section>
+            <h2>Technologies Used</h2>
+
+            <div class="technologies">
+                <span>n8n</span>
+                <span>Google Gemini</span>
+                <span>Generative AI</span>
+                <span>LLM</span>
+                <span>RSS Feeds</span>
+                <span>APIs</span>
+                <span>Gmail</span>
+            </div>
+        </section>
+
+        <!-- Workflow -->
+        <section>
+            <h2>Workflow Process</h2>
+
+            <div class="workflow">
+
+                <div class="step">
+                    <h3>01. Schedule Trigger</h3>
+                    <p>
+                        Starts the workflow automatically
+                        based on the configured schedule.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <h3>02. RSS News Collection</h3>
+                    <p>
+                        Collects the latest AI and technology
+                        news articles from RSS feeds.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <h3>03. Data Merger</h3>
+                    <p>
+                        Combines the incoming news data
+                        into a single workflow.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <h3>04. Data Aggregator</h3>
+                    <p>
+                        Organizes the collected news articles
+                        for further processing.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <h3>05. Google Gemini</h3>
+                    <p>
+                        Uses Generative AI to create
+                        concise and readable news summaries.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <h3>06. Gmail Integration</h3>
+                    <p>
+                        Automatically sends the summarized
+                        news updates through email.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Output -->
+        <section>
+            <h2>Project Output</h2>
+
+            <p>
+                The workflow automatically delivers AI news and
+                technology updates through Gmail, including brief
+                summaries and links to the original articles.
+            </p>
+
+            <div class="screenshots">
+
+                <figure>
+                    <img src="assets/output-1.webp"
+                         alt="AI news summary email output">
+
+                    <figcaption>
+                        Output 1 – AI News Summary delivered through Gmail.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="assets/output-2.webp"
+                         alt="Technology news email output">
+
+                    <figcaption>
+                        Output 2 – Technology Updates with article links.
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section>
+            <h2>Key Features</h2>
+
+            <ul>
+                <li>Automated AI news collection using RSS feeds.</li>
+                <li>AI-powered news summarization using Google Gemini.</li>
+                <li>Combines news from multiple RSS sources.</li>
+                <li>Scheduled workflow execution.</li>
+                <li>Automatic Gmail delivery.</li>
+                <li>Provides links to original news articles.</li>
+            </ul>
+        </section>
+
+        <!-- Requirements -->
+        <section>
+            <h2>Requirements</h2>
+
+            <ul>
+                <li>n8n account or self-hosted n8n instance.</li>
+                <li>Google Gemini API credentials.</li>
+                <li>Gmail credentials configured in n8n.</li>
+                <li>Valid RSS feed URLs.</li>
+            </ul>
+        </section>
+
+        <!-- Contact -->
+        <section>
+            <h2>Project Developer</h2>
+
+            <p><strong>Gade Hansika</strong></p>
+            <p>Aspiring Generative AI Engineer</p>
+
+            <div class="links">
+                <a href="https://github.com/gadehansika"
+                   target="_blank">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/gade-hansika/"
+                   target="_blank">LinkedIn</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            AI News Summarizer & Automation Workflow
+        </p>
+        <p>Developed by Gade Hansika</p>
+    </footer>
+
+</body>
+</html>
